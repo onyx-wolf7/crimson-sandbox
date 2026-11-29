@@ -1,2 +1,5 @@
 # crimson-sandbox
-Lightweight SQL utilities and helpers (crimson-sandbox)
+
+Lightweight `SQL` utilities maintained by @onyx-wolf7.
+
+- Focus: Shipping pragmatic web apps with minimal dependencies.
